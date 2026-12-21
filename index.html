@@ -53,9 +53,26 @@ header.scrolled .nav{padding:11px 0}
 .nav nav{margin-left:auto;display:flex;gap:30px}
 .nav nav a{color:var(--ink-dim);font-size:.92rem;font-weight:500}
 .nav nav a:hover{color:var(--gold-bright)}
-.nav .cta{margin-left:8px;border:1px solid var(--gold);color:var(--gold-bright);padding:9px 18px;border-radius:999px;font-size:.9rem;font-weight:600;transition:.25s}
+.nav .cta{margin-left:8px;border:1px solid var(--gold);color:var(--gold-bright);padding:9px 18px;border-radius:12px;font-size:.9rem;font-weight:600;transition:.25s;white-space:nowrap}
 .nav .cta:hover{background:var(--gold);color:#171106}
-@media(max-width:760px){.nav nav{display:none}}
+.mnav{display:none}
+section[id]{scroll-margin-top:92px}
+@media(max-width:760px){
+  .nav nav{display:none}
+  .nav{gap:11px;padding:13px 0}
+  header.scrolled .nav{padding:9px 0 13px}
+  .brand{gap:10px}
+  .brand img{width:36px;height:36px;border-radius:9px}
+  .brand .word{font-size:1.18rem}
+  .brand small{font-size:.52rem;letter-spacing:.22em;white-space:nowrap}
+  .nav .cta{margin-left:auto;padding:8px 13px;font-size:.84rem;border-radius:11px}
+  .mnav{display:block;border-top:1px solid var(--line-soft)}
+  .mnav-in{display:flex;gap:27px;overflow-x:auto;padding-top:10px;padding-bottom:11px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .mnav-in::-webkit-scrollbar{display:none}
+  .mnav-in a{color:var(--ink-dim);font-size:.88rem;font-weight:500;white-space:nowrap}
+  .mnav-in a:active,.mnav-in a:hover{color:var(--gold-bright)}
+  section[id]{scroll-margin-top:128px}
+}
 
 /* ---------- hero ---------- */
 .hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:150px 0 90px;overflow:hidden}
@@ -70,7 +87,7 @@ header.scrolled .nav{padding:11px 0}
 .hero p.lede{max-width:56ch;color:var(--ink-dim);font-size:1.16rem;margin-top:24px}
 .hero p.lede b{color:var(--ink);font-weight:600}
 .hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:38px}
-.btn{display:inline-block;padding:14px 28px;border-radius:999px;font-weight:600;font-size:.98rem;transition:.25s;border:1px solid transparent}
+.btn{display:inline-block;padding:14px 28px;border-radius:14px;font-weight:600;font-size:.98rem;transition:.25s;border:1px solid transparent}
 .btn-gold{background:linear-gradient(180deg,var(--gold-bright),var(--gold));color:#1d1404;box-shadow:0 8px 30px #c9a24a38}
 .btn-gold:hover{transform:translateY(-2px);color:#1d1404;box-shadow:0 14px 38px #c9a24a4d}
 .btn-ghost{border-color:#f1e8d645;color:var(--ink)}
@@ -213,6 +230,14 @@ footer{border-top:1px solid var(--line-soft);padding:44px 0 54px;color:var(--ink
     </nav>
     <a class="cta" href="#contact">Start a Book</a>
   </div>
+  <div class="mnav"><div class="wrap mnav-in">
+    <a href="#imprint">The Imprint</a>
+    <a href="#publish">What We Publish</a>
+    <a href="#shelf">The Shelf</a>
+    <a href="#process">Process</a>
+    <a href="#studio">The Studio</a>
+    <a href="#contact">Contact</a>
+  </div></div>
 </header>
 
 <section class="hero">
