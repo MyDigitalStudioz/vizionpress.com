@@ -135,7 +135,9 @@ section[id]{scroll-margin-top:92px}
 
 /* ---------- shelf ---------- */
 .shelf-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
-@media(max-width:860px){.shelf-grid{grid-template-columns:1fr;max-width:400px}}
+@media(min-width:1024px){.shelf-grid{grid-template-columns:repeat(4,1fr)}.book-cover h3{font-size:1.42rem}}
+@media(max-width:1023px){.shelf-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.shelf-grid{grid-template-columns:1fr;max-width:400px}}
 .book{perspective:900px}
 .book-cover{aspect-ratio:1/1;border-radius:6px 14px 14px 6px;padding:30px 28px;display:flex;flex-direction:column;position:relative;overflow:hidden;transition:transform .45s cubic-bezier(.2,.8,.25,1);box-shadow:12px 18px 40px #00000070,inset 4px 0 10px #00000055}
 .book:hover .book-cover{transform:rotateY(-9deg) rotateX(2deg) translateY(-6px)}
@@ -148,6 +150,7 @@ section[id]{scroll-margin-top:92px}
 .bc-1{background:linear-gradient(150deg,#37503c,#1e2f23 70%);color:#f3ecd9}
 .bc-2{background:linear-gradient(150deg,#7a4a22,#4a2a10 70%);color:#f7ecd7}
 .bc-3{background:linear-gradient(150deg,#8a5a18,#5c3a0c 70%);color:#fdf3da}
+.bc-4{background:linear-gradient(150deg,#7c2d2d,#471313 70%);color:#f9efdb}
 .book-meta{display:flex;align-items:center;gap:10px;margin-top:16px;padding:0 2px}
 .book-meta .status{font-size:.7rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;padding:5px 11px;border-radius:999px;border:1px solid var(--line);color:var(--gold-bright)}
 .book-meta .status.live{border-color:#7fb06988;color:#a8d08d}
@@ -298,8 +301,8 @@ footer{border-top:1px solid var(--line-soft);padding:44px 0 54px;color:var(--ink
       <p>VizionPress exists to give those stories a proper press. Working hand in hand with <b>BookVizion</b>, we take a story from the telling — a grandparent's memory, a kid's adventure, the one that gets retold at every gathering — and carry it all the way to a <b>finished, printed, hold-it-in-your-hands book</b>.</p>
       <p>No print-on-demand shrug, no template sameness. Typeset with care, illustrated with intent, and proofed like it will outlive us. Because it might.</p>
       <div class="stats">
-        <div><b>3</b><span>Books on the shelf</span></div>
-        <div><b>1</b><span>Published &amp; shipping</span></div>
+        <div><b>4</b><span>Books on the shelf</span></div>
+        <div><b>2</b><span>Published &amp; shipping</span></div>
         <div><b>∞</b><span>Stories still untold</span></div>
       </div>
     </div>
@@ -364,6 +367,15 @@ footer{border-top:1px solid var(--line-soft);padding:44px 0 54px;color:var(--ink
           <span class="bk-mark">✦</span>
         </div>
         <div class="book-meta"><span class="status live">Published</span><span class="note">Book One — out now</span></div>
+      </article>
+      <article class="book rv">
+        <div class="book-cover bc-4">
+          <span class="bk-eyebrow">VizionPress</span>
+          <h3>The Night I Met Santa</h3>
+          <p class="bk-author">by Jack Farrell</p>
+          <span class="bk-mark">✦</span>
+        </div>
+        <div class="book-meta"><span class="status live">Published</span><span class="note">A Christmas keepsake</span></div>
       </article>
       <article class="book rv">
         <div class="book-cover bc-2">
