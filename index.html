@@ -71,6 +71,7 @@ section[id]{scroll-margin-top:92px}
   .mnav-in::-webkit-scrollbar{display:none}
   .mnav-in a{color:var(--ink-dim);font-size:.88rem;font-weight:500;white-space:nowrap}
   .mnav-in a:active,.mnav-in a:hover{color:var(--gold-bright)}
+  .btn{padding:13px 20px;font-size:.93rem}
   section[id]{scroll-margin-top:128px}
 }
 
@@ -87,8 +88,9 @@ section[id]{scroll-margin-top:92px}
 .hero p.lede{max-width:56ch;color:var(--ink-dim);font-size:1.16rem;margin-top:24px}
 .hero p.lede b{color:var(--ink);font-weight:600}
 .hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:38px}
-.btn{display:inline-block;padding:14px 28px;border-radius:14px;font-weight:600;font-size:.98rem;transition:.25s;border:1px solid transparent}
-.btn-gold{background:linear-gradient(180deg,var(--gold-bright),var(--gold));color:#1d1404;box-shadow:0 8px 30px #c9a24a38}
+.btn{display:inline-block;padding:14px 28px;border-radius:14px;font-weight:600;font-size:.98rem;transition:.25s;border:1px solid transparent;white-space:nowrap}
+.btn-gold{background:linear-gradient(110deg,var(--gold-deep) 0%,var(--gold) 24%,#f0d48a 42%,var(--gold-bright) 56%,#cf943f 76%,var(--gold-deep) 100%);background-size:230% 100%;animation:aurora 7s ease-in-out infinite alternate;color:#1d1404;box-shadow:0 8px 30px #c9a24a38}
+@keyframes aurora{from{background-position:0% 50%}to{background-position:100% 50%}}
 .btn-gold:hover{transform:translateY(-2px);color:#1d1404;box-shadow:0 14px 38px #c9a24a4d}
 .btn-ghost{border-color:#f1e8d645;color:var(--ink)}
 .btn-ghost:hover{border-color:var(--gold);color:var(--gold-bright)}
@@ -406,7 +408,7 @@ footer{border-top:1px solid var(--line-soft);padding:44px 0 54px;color:var(--ink
           <li><b>Art &amp; words built together</b> — illustrated spread by spread</li>
           <li><b>Printed &amp; published</b> — real books, in real hands</li>
         </ul>
-        <a class="btn btn-gold" href="https://bookvizion.com">Make your book at BookVizion →</a>
+        <a class="btn btn-gold" href="https://bookvizion.com">Make your book at BookVizion&nbsp;→</a>
       </div>
       <div class="spot-art"><img src="assets/bookvizion.jpg" alt="The BookVizion splash plate — a golden open book with a swirl of sparkles"></div>
     </div>
