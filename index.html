@@ -159,6 +159,22 @@ section[id]{scroll-margin-top:92px}
 .band blockquote em{color:var(--gold-bright);font-style:italic}
 .band p{margin-top:22px;color:var(--ink-dim);letter-spacing:.28em;text-transform:uppercase;font-size:.74rem;font-weight:600}
 
+/* ---------- spotlight ---------- */
+.spot-panel{display:grid;grid-template-columns:1.02fr .98fr;border:1px solid var(--line);border-radius:22px;overflow:hidden;background:linear-gradient(160deg,#241a10,#171208);box-shadow:0 34px 90px #00000080}
+@media(max-width:860px){.spot-panel{grid-template-columns:1fr}}
+.spot-art{position:relative;min-height:340px}
+.spot-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:32% center}
+@media(max-width:860px){.spot-art{min-height:0;aspect-ratio:16/9}}
+.spot-copy{padding:52px 48px}
+@media(max-width:860px){.spot-copy{padding:36px 28px}}
+.spot-copy h2{font-size:clamp(1.9rem,3.8vw,2.7rem);margin-top:14px}
+.spot-copy p{color:var(--ink-dim);margin-top:16px}
+.spot-copy p b{color:var(--ink)}
+.spot-points{list-style:none;margin:24px 0 32px}
+.spot-points li{padding:8px 0;border-top:1px dashed #f1e8d61c;color:var(--ink-dim);font-size:.97rem}
+.spot-points li::before{content:"✦ ";color:var(--gold)}
+.spot-points li b{color:var(--ink)}
+
 /* ---------- process ---------- */
 .process{background:var(--bg2);border-block:1px solid var(--line-soft)}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:step}
@@ -226,6 +242,7 @@ footer{border-top:1px solid var(--line-soft);padding:44px 0 54px;color:var(--ink
       <a href="#imprint">The Imprint</a>
       <a href="#publish">What We Publish</a>
       <a href="#shelf">The Shelf</a>
+      <a href="#bookvizion">BookVizion</a>
       <a href="#process">Process</a>
     </nav>
     <a class="cta" href="#contact">Start a Book</a>
@@ -234,6 +251,7 @@ footer{border-top:1px solid var(--line-soft);padding:44px 0 54px;color:var(--ink
     <a href="#imprint">The Imprint</a>
     <a href="#publish">What We Publish</a>
     <a href="#shelf">The Shelf</a>
+    <a href="#bookvizion">BookVizion</a>
     <a href="#process">Process</a>
     <a href="#studio">The Studio</a>
     <a href="#contact">Contact</a>
@@ -372,6 +390,26 @@ footer{border-top:1px solid var(--line-soft);padding:44px 0 54px;color:var(--ink
   <div class="wrap rv">
     <blockquote>“Imagination is everything. <em>The rest is craft.</em>”</blockquote>
     <p>The VizionPress Motto</p>
+  </div>
+</section>
+
+<section id="bookvizion">
+  <div class="wrap">
+    <div class="spot-panel rv">
+      <div class="spot-copy">
+        <p class="eyebrow">The Studio · BookVizion</p>
+        <h2>Where the books are made.</h2>
+        <p>VizionPress is the imprint. <b>BookVizion</b> is the studio where your book actually gets made — the storybook house of DigitalStudioz, where a story you tell becomes a real, published picture book.</p>
+        <p>Bring the story in whatever shape it exists — a manuscript, a poem, a lifetime of memories — and BookVizion carries it through art, typesetting, proofing and print, with VizionPress on the spine.</p>
+        <ul class="spot-points">
+          <li><b>Storybook plans from $99</b> — pick the lane that fits your book</li>
+          <li><b>Art &amp; words built together</b> — illustrated spread by spread</li>
+          <li><b>Printed &amp; published</b> — real books, in real hands</li>
+        </ul>
+        <a class="btn btn-gold" href="https://bookvizion.com">Make your book at BookVizion →</a>
+      </div>
+      <div class="spot-art"><img src="assets/bookvizion.jpg" alt="The BookVizion splash plate — a golden open book with a swirl of sparkles"></div>
+    </div>
   </div>
 </section>
 
