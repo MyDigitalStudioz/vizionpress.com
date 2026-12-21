@@ -43,8 +43,8 @@ section{padding:110px 0}
 /* ---------- header ---------- */
 header{position:fixed;inset:0 0 auto 0;z-index:60;transition:background .35s,border-color .35s,padding .35s;border-bottom:1px solid transparent}
 header.scrolled{background:#14100cf2;backdrop-filter:blur(10px);border-color:var(--line-soft)}
-.nav{display:flex;align-items:center;gap:16px;padding:18px 0;transition:padding .35s}
-header.scrolled .nav{padding:11px 0}
+.nav{display:flex;align-items:center;gap:16px;padding-block:18px;transition:padding .35s}
+header.scrolled .nav{padding-block:11px}
 .brand{display:flex;align-items:center;gap:13px;color:var(--ink)}
 .brand img{width:42px;height:42px;border-radius:10px;box-shadow:0 0 0 1px var(--line)}
 .brand .word{font-family:var(--serif);font-size:1.42rem;font-weight:640;letter-spacing:.015em;line-height:1}
@@ -59,8 +59,8 @@ header.scrolled .nav{padding:11px 0}
 section[id]{scroll-margin-top:92px}
 @media(max-width:760px){
   .nav nav{display:none}
-  .nav{gap:11px;padding:13px 0}
-  header.scrolled .nav{padding:9px 0 13px}
+  .nav{gap:11px;padding-block:13px}
+  header.scrolled .nav{padding-block:9px 13px}
   .brand{gap:10px}
   .brand img{width:36px;height:36px;border-radius:9px}
   .brand .word{font-size:1.18rem}
